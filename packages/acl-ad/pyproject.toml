@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "acl-ad"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "core-contracts",
+]
+
+[tool.uv.sources]
+core-contracts = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/acl_ad"]
